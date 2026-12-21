@@ -1,0 +1,15 @@
+name = "aster-search"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[vars]
+# اختياري: لو حطيت BRAVE_API_KEY كـ secret بيتفعّل بحث الويب العام (Brave). من غيره المحرك بيشتغل
+# بمصادر مجانية: ويكيبيديا، ويكاموس، StackOverflow وMath.StackExchange.
+DEFAULT_LIMIT = "5"
+# رابط SearXNG بتاعك (من غير / في الآخر)، مثلًا https://searx.example.com. سيبه فاضي لو لسه.
+# هيدرات الحماية لو فيه (secret): SEARXNG_HEADERS = {"CF-Access-Client-Id":"..","CF-Access-Client-Secret":".."}
+SEARXNG_URL = ""
+
+# بيصحّي SearXNG على Blitz كل 25 دقيقة (من غير ما تعمل ping بإيدك)
+[triggers]
+crons = ["*/25 * * * *"]

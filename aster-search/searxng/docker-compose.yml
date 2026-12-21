@@ -1,0 +1,12 @@
+# تشغيل SearXNG بتاعك: docker compose up -d   (بعدها http://localhost:8888)
+services:
+  searxng:
+    image: searxng/searxng:latest
+    container_name: searxng
+    ports:
+      - "8888:8080"
+    volumes:
+      - ./config:/etc/searxng:rw
+    environment:
+      - SEARXNG_BASE_URL=http://localhost:8888/
+    restart: unless-stopped

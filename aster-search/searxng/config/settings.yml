@@ -1,0 +1,14 @@
+# إعدادات SearXNG لـ Aster. الملف ده بيتضاف فوق الإعدادات الافتراضية.
+use_default_settings: true
+
+server:
+  # غيّرها لنص عشوائي طويل (مثلًا: openssl rand -hex 32)
+  secret_key: "CHANGE_ME_TO_A_LONG_RANDOM_STRING"
+  limiter: false        # النسخة دي خاصة بوركرك، مش عامة
+  image_proxy: false
+
+search:
+  safe_search: 2        # تطبيق تعليمي: أعلى فلترة
+  formats:
+    - html
+    - json              # لازم json متفعّل وإلا الـ API بيرد 403
