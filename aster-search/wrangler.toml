@@ -8,7 +8,7 @@ compatibility_date = "2025-09-01"
 DEFAULT_LIMIT = "5"
 # رابط SearXNG بتاعك (من غير / في الآخر)، مثلًا https://searx.example.com. سيبه فاضي لو لسه.
 # هيدرات الحماية لو فيه (secret): SEARXNG_HEADERS = {"CF-Access-Client-Id":"..","CF-Access-Client-Secret":".."}
-SEARXNG_URL = ""
+SEARXNG_URL = "https://aster-searxng.aster.prod.page"
 
 # بيصحّي SearXNG على Blitz كل 25 دقيقة (من غير ما تعمل ping بإيدك)
 [triggers]
